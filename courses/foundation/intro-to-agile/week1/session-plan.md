@@ -60,7 +60,9 @@ Use this link to order items: [Lost at Sea](https://lost-at-sea.netlify.app/)
 - 2 boxes of chocolate bars
 - A fishing kit with rod
 
+<!-- {% raw %} -->
 {% hint style="danger" %}
+<!-- {% endraw %} -->
 **🔒 FACILITATOR GUIDE - TRAINEES: STOP HERE**
 
 The section below contains facilitation instructions and strategy. If you are a trainee, do not read further - complete the exercise first!
@@ -153,9 +155,13 @@ You can use some of these questions (or statements) to debrief the exercise and 
 - How well did you "respond to change"?
 - What parallels do you see between this exercise and real software development?
 
+<!-- {% raw %} -->
 {% endhint %}
+<!-- {% endraw %} -->
 
+<!-- {% raw %} -->
 {% hint style="info" %}
+<!-- {% endraw %} -->
 
 ---
 
