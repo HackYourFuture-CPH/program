@@ -1,17 +1,16 @@
 # Build AI/ML Applications (Week 1)
 
-This module focuses on building complete AI/ML applications using AWS services, with emphasis on Generative AI.
+This module covers AWS artificial intelligence and machine learning services, teaching trainees to utilize AI/ML services on AWS to build applications.
 
-## Generative AI
+## Machine Learning
 
-| Week | Topic                          | Content                                                                                                                                            | Description                                     |
-| ---- | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
-| 1.   | Introduction to Generative AI  | [Fundamentals of Generative AI](https://skillbuilder.aws/learn/FKXM21R555/fundamentals-of-generative-ai/ZFX96NREH4)                                | Core concepts and applications of generative AI |
-| 1.   | Amazon Bedrock                 | [Amazon Bedrock Getting Started](https://skillbuilder.aws/learn/63KTRM86DQ/amazon-bedrock-getting-started/SC2Y3HMAUE)                              | AWS managed service for foundation models       |
-| 1.   | Generative AI Solutions on AWS | [Developing Generative AI Solutions](https://skillbuilder.aws/learn/PWJCMNXWHT/developing-generative-artificial-intelligence-solutions/JFB95SXNPF) | Building complete GenAI solutions               |
+| Week | Topic                            | Content                                                                                                                                                                                 | Description                                   |
+| ---- | -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| 1.   | Introduction to Machine Learning | [Introduction to Machine Learning - Art of the Possible](https://skillbuilder.aws/learn/W5U4ZWMGAH/introduction-to-machine-learning-art-of-the-possible/YSW8SJ3N3Q?parentId=2PW43AVTYR) | Overview of ML possibilities and applications |
+| 1.   | ML Terminologies and Concepts    | [Machine Learning Terminology and Process](https://skillbuilder.aws/learn/8U8G8MKUEK/machine-learning-terminology-and-process/DMCV9X9A2V?parentId=2PW43AVTYR)                           | Essential ML vocabulary and processes         |
+| 1.   | AI/ML Fundamentals               | [Fundamentals of Machine Learning and Artificial Intelligence](https://skillbuilder.aws/learn/16ASDUHF86/fundamentals-of-machine-learning-and-artificial-intelligence/M7JZCTA94N)       | Core concepts of AI and ML                    |
 
 ## Learning goals
 
-- [ ] Understand Generative AI fundamentals and applications
-- [ ] Work with Amazon Bedrock for generative AI solutions
-- [ ] Understand how to develop generative AI applications on AWS
+- [ ] Understand machine learning fundamentals and terminology
+- [ ] Learn AI/ML concepts and processes

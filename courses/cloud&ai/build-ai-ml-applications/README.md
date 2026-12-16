@@ -1,10 +1,10 @@
 # Build AI/ML Applications
 
-This module focuses on building complete AI/ML applications using AWS services, with emphasis on Generative AI and Agentic AI solutions.
+This module covers AWS artificial intelligence and machine learning services, teaching trainees to integrate AI capabilities into their applications.
 
-## Generative AI
+## Machine Learning
 
-| Week | Topic                                               |
-| ---- | --------------------------------------------------- |
-| 1.   | [Generative AI on AWS](./week1/README.md)           |
-| 2.   | [Agentic AI on AWS and Workshop](./week2/README.md) |
+| Week | Topic                                                        |
+| ---- | ------------------------------------------------------------ |
+| 1.   | [Introduction to Machine Learning on AWS](./week1/README.md) |
+| 2.   | [Machine Learning Workshop](./week2/README.md)               |
