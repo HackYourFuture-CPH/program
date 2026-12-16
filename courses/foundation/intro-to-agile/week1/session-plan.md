@@ -61,9 +61,15 @@ Use this link to order items: [Lost at Sea](https://lost-at-sea.netlify.app/)
 - A fishing kit with rod
 
 <!-- {% raw %} -->
+
 {% hint style="danger" %}
+
 <!-- {% endraw %} -->
+<!-- markdownlint-disable MD036 -->
+
 **🔒 FACILITATOR GUIDE - TRAINEES: STOP HERE**
+
+<!-- markdownlint-enable MD036 -->
 
 The section below contains facilitation instructions and strategy. If you are a trainee, do not read further - complete the exercise first!
 
@@ -156,11 +162,15 @@ You can use some of these questions (or statements) to debrief the exercise and 
 - What parallels do you see between this exercise and real software development?
 
 <!-- {% raw %} -->
+
 {% endhint %}
+
 <!-- {% endraw %} -->
 
 <!-- {% raw %} -->
+
 {% hint style="info" %}
+
 <!-- {% endraw %} -->
 
 ---

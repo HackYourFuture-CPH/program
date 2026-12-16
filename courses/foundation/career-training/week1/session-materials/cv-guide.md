@@ -119,11 +119,17 @@ Simple (but great looking) to do app built with Reactjs, Nodejs and Expressjs al
 #### YouTube UI Clone | Jan 2021 | [Demo](https://nazeh.github.io/youtube_video_player_page/) | [Source](https://github.com/Nazeh/youtube_video_player_page)
 
 <!-- {% raw %} -->
+
 {% hint style="warning" %}
+
 <!-- {% endraw %} -->
+
 Be sure that the quality of the projects shared in this section are representative of your skills as a developer! Recruiters will judge your work, so be sure there projects show the best you can do! Needless to say, be also sure that each project follows the best practices on GitHub, like including a readme file, etc.
+
 <!-- {% raw %} -->
+
 {% endhint %}
+
 <!-- {% endraw %} -->
 
 ### 7. Other information including languages and hobbies
@@ -153,23 +159,33 @@ Once your CV is ready, set the editing rights in Google Slides to "Anyone with t
 And then submit the URL to the HYF team via Slack. We will then give you feedback (if needed) to be sure you end with a good CV that gets you interviews.
 
 <!-- {% raw %} -->
+
 {% hint style="info" %}
+
 <!-- {% endraw %} -->
 
 ### IMPORTANT
 
 Once you submitted your CV, please be sure to **_continue to update it in the same file_** with new projects and experiences. That way we can be sure that every time you need feedback we can work from an up-to-date version.
+
 <!-- {% raw %} -->
+
 {% endhint %}
+
 <!-- {% endraw %} -->
 
 <!-- {% raw %} -->
+
 {% hint style="info" %}
+
 <!-- {% endraw %} -->
 
 ### EVEN MORE IMPORTANT
 
 During and after HackYourFuture, it is crucial that you keep us informed with your progress and what you are up to. Also know that the HYF team is always available to connect with your case worker or contact person in the Kommune or at your Job Center, if necessary. If so, just reach out to us on Slack!
+
 <!-- {% raw %} -->
+
 {% endhint %}
+
 <!-- {% endraw %} -->

@@ -76,8 +76,11 @@ For each week, include:
 Use each of the three prompts above using your own personal learning goals, and evaluate what you like and don't like about the output of the AI. Bonus: Try tweaking a prompt template to shape the output more to your own personal needs.
 
 <!-- {% raw %} -->
+
 {% hint style="info" %}
+
 <!-- {% endraw %} -->
+
 **Top tip**
 If AI writes code you can’t explain:
 
@@ -86,8 +89,11 @@ If AI writes code you can’t explain:
 - Rewrite it yourself until you understand
 
 That is the moment where learning happens, so don't miss out by skipping ahead!
+
 <!-- {% raw %} -->
+
 {% endhint %}
+
 <!-- {% endraw %} -->
 
 ### Design - Code explanation
@@ -274,8 +280,11 @@ So far we've been using AI in "chat" or "edit" mode - you ask a question or requ
 GitHub Copilot has an agent mode you can try - instead of asking for a single edit, you can ask it to complete a larger task and it will work through the steps itself.
 
 <!-- {% raw %} -->
+
 {% hint style="warning" %}
+
 <!-- {% endraw %} -->
+
 **Before using agent mode:**
 
 - Agent mode uses significantly more of your AI usage credits than chat mode.
