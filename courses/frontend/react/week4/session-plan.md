@@ -39,6 +39,7 @@ export const UserSettingsContext = createContext();
 ### Providing the value to Context
 
 - Demonstrate how to provide context values using the `value` prop of the Provider
+<!-- {% raw %} -->
 
 ```jsx
 // AppPage.jsx
@@ -56,6 +57,8 @@ export function AppPage() {
   );
 }
 ```
+
+<!-- {% endraw %} -->
 
 ### Use the value in another component
 
